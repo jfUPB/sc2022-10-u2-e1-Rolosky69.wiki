@@ -1,1 +1,1 @@
-Welcome to the sc2022-10-u2-e1-Rolosky69 wiki!
+Primero se debe entender como funciona el código entero y tratar de pensar que variables pueden ayudar a completar el código faltante.
